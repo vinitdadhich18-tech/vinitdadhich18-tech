@@ -1,21 +1,70 @@
-# Hey, I'm Vinit Dadhich 👋
+# 👋 Hey, I'm Vinit Dadhich
 
-### Engineering Student | Aspiring Backend Developer | C++ Problem Solver
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Backend+Developer;Building+with+Node.js+%26+Express.js;Solving+DSA+in+C%2B%2B;Learning.+Building.+Improving." alt="Animated introduction" />
+</p>
 
-I enjoy building practical applications, solving problems with code, and learning how software works behind the scenes.
+<p align="center">
+  Engineering Student&nbsp; • &nbsp;Backend Development&nbsp; • &nbsp;C++ DSA
+</p>
 
-- 🔭 Currently working on **SkillBridge**
-- 🌱 Learning **Node.js, Express.js, REST APIs, authentication, and databases**
-- 💻 Practicing **Data Structures & Algorithms in C++**
-- 🚀 Interested in backend engineering, full-stack development, and open source
-- 📍 India
+---
+
+## 🌐 Find Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/vinit-dadhich18/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/vinitdadhich18-tech">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://leetcode.com/u/vinitdadhich18/">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+</p>
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,js,html,css,nodejs,express,mongodb,react,tailwind,vite,git,github,vscode,postman&perline=14" alt="C++, JavaScript, HTML, CSS, Node.js, Express, MongoDB, React, Tailwind CSS, Vite, Git, GitHub, VS Code, Postman" />
+### 🎨 Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&perline=8" alt="Frontend technologies" />
+</p>
+
+### ⚙️ Backend & Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,mongodb&perline=8" alt="Backend and database technologies" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/REST_APIs-222222?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/JWT_Authentication-222222?style=for-the-badge" alt="JWT Authentication" />
+</p>
+
+### 💻 Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,c,js,ts,python&perline=8" alt="Programming languages" />
+</p>
+
+### 🔧 Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&perline=8" alt="Development tools" />
+</p>
+
+### 🌱 Currently Exploring
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-Learning-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Learning Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-Learning-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="Learning TypeScript" />
+  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Learning Python" />
 </p>
 
 
@@ -55,20 +104,6 @@ A collection of solutions and practice problems focused on data structures, algo
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinitdadhich18-tech&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-<p align="left">
-  <a href="https://github.com/vinitdadhich18-tech">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <!-- Replace YOUR_LINKEDIN_URL with your actual LinkedIn profile URL -->
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
 </p>
 
 ---
