@@ -67,26 +67,29 @@
   <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Learning Python" />
 </p>
 
-
 ---
 
 ## 🚀 Featured Projects
 
 ### 1. SkillBridge
 
-A full-stack project focused on building practical application development skills.
+A backend project focused on connecting students with skill-building and career opportunities.
 
-- Backend APIs and authentication
-- User profiles and application functionality
+- User authentication and profiles
+- Application and resume management
 - **Tech:** Node.js, Express.js, MongoDB
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vinitdadhich18-tech/SkillBridge)
 
-### 2. Spotify Backend Clone
+### 2. Travel-QA-System (Reminisce AI)
 
-A backend development project exploring music-platform functionality.
+A hybrid RAG + OKF-based question-answering system for travel agency customer support.
 
-[![View Repository](https://img.shields.io/badge/View_Repository-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://github.com/vinitdadhich18-tech/Spotify-Backend-Clone)
+- Policy and operational notice retrieval
+- Evidence-based responses and human escalation
+- **Tech:** Node.js, Chroma, Gemini Embeddings, Groq, MongoDB
+
+[![View Repository](https://img.shields.io/badge/View_Repository-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vinitdadhich18-tech/Travel-QA-System)
 
 ### 3. DSA in C++
 
@@ -99,13 +102,31 @@ A collection of solutions and practice problems focused on data structures, algo
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vinitdadhich18-tech&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Vinit's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=vinitdadhich18-tech&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" alt="Vinit's GitHub Stats" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinitdadhich18-tech&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vinitdadhich18-tech&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
 ---
 
-⭐ *Always learning, building, and improving — one commit at a time.*
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Always learning, building, and improving — one commit at a time.
+
+</div>
